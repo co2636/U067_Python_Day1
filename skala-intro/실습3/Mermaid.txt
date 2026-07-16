@@ -1,0 +1,26 @@
+graph TD
+    A([시작: 문제 확인]) --> B[1. 문제 분석 및 이해]
+    B --> B1{입출력 제한사항 및<br>예제 케이스 확인}
+    
+    B1 --> C[2. 해결 전략 구상]
+    C --> C1[손으로 알고리즘 흐름 그리기 / 의사코드 작성]
+    C1 --> C2{시간/공간 복잡도 예측}
+    
+    C2 -- "비효율적임 (시간 초과 우려)" --> C
+    C2 -- "적절함" --> D[3. 파이썬 코드 구현]
+    
+    D --> E[4. 1차 검증 및 디버깅]
+    E --> E1{예제 및 예외 케이스<br>테스트 통과 여부}
+    
+    E1 -- "실패 (에러/오답)" --> E2[코드 분석 및 디버깅]
+    E2 --> D
+    
+    E1 -- "성공" --> F[5. 리팩토링]
+    F --> F1[가독성 개선 및 파이써닉한 코드로 최적화]
+    
+    F1 --> G([종료: 최종 제출])
+
+    style A fill:#4CAF50,stroke:#388E3C,stroke-width:2px,color:#fff
+    style G fill:#FF5722,stroke:#E64A19,stroke-width:2px,color:#fff
+    style C2 fill:#FFF59D,stroke:#FBC02D,stroke-width:1px
+    style E1 fill:#FFF59D,stroke:#FBC02D,stroke-width:1px
